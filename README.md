@@ -34,9 +34,6 @@ Through these tasks, I gained practical experience in Python programming, proble
 These projects were completed as part of my **Python Programming Internship at CodeSoft**.
 
 **Developer
-Hemavathi
+Hemavathi G
 
 GitHub: https://github.com/hemavathi18-del
-**Hemavathi G**
-
-GitHub: [Your GitHub Profile Link]
